@@ -225,3 +225,57 @@
   });
 
 })();
+
+/* ─── MOBILE HAMBURGER MENU ─────────────────────────────
+   Added so this page matches the nav behavior on the rest of
+   the site. Runs as its own IIFE, independent of the search
+   logic above, so a missing element here can't break search. */
+(function () {
+  const hamburger = document.getElementById('hamburger');
+  const navLinks   = document.getElementById('navLinks');
+  const navOverlay = document.getElementById('navOverlay');
+
+  if (!hamburger || !navLinks || !navOverlay) {
+    console.warn('Hamburger menu: missing element(s).', {
+      hamburger: !!hamburger,
+      navLinks: !!navLinks,
+      navOverlay: !!navOverlay
+    });
+    return;
+  }
+
+  function openMenu() {
+    navLinks.classList.add('open');
+    hamburger.classList.add('active');
+    navOverlay.classList.add('active');
+    hamburger.setAttribute('aria-expanded', 'true');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeMenu() {
+    navLinks.classList.remove('open');
+    hamburger.classList.remove('active');
+    navOverlay.classList.remove('active');
+    hamburger.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  }
+
+  hamburger.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const isOpen = navLinks.classList.contains('open');
+    isOpen ? closeMenu() : openMenu();
+  });
+
+  // Close menu when a link is tapped
+  navLinks.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', closeMenu);
+  });
+
+  // Close menu when tapping the dark overlay
+  navOverlay.addEventListener('click', closeMenu);
+
+  // Close menu automatically if window is resized back to desktop
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 768) closeMenu();
+  });
+})();
