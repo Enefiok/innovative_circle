@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificates — Innovative Circle</title>
+    <link rel="stylesheet" href="css/courses.css">
+    <link rel="stylesheet" href="css/cert.css">
+</head>
+<body>
+
+<div class="main-wrapper">
+    <div class="bg-texture"></div>
+
+    <header class="navbar">
+        <div class="logo">Innovative Circle</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="course.html">Courses</a></li>
+                <li><a href="certPage.html">Certificates</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="cert-content">
+        <h1 class="fade-in">Digital Hub</h1>
+        <p class="subtitle fade-in">How to Earn your Digital Certificate</p>
+
+        <div class="steps-container">
+            <div class="step"><span>1. Pay Fee</span></div>
+            <div class="arrow">→</div>
+            <div class="step"><span>2. Take Exam</span></div>
+            <div class="arrow">→</div>
+            <div class="step"><span>3. Get Certified</span></div>
+        </div>
+
+        <button class="apply-btn" onclick="applyForCertification()">Apply for Certification</button>
+
+        <div class="verify-box">
+            <h3>Verify Your Certificate</h3>
+            <div class="verify-input-group">
+                <input type="text" id="cert-input" placeholder="Enter Certificate ID...">
+                <button onclick="verifyCertificate()">Verify</button>
+            </div>
+            <div id="result-display" class="result-area"></div>
+        </div>
+    </main>
+</div>
+
+<script src="js/cert.js"></script>
+</body>
+</html>

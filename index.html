@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Innovative Circle — My Projects</title>
+
+  <!-- External icon libraries -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+  
+
+  <div class="main-wrapper">
+    <div class="bg-texture"></div>
+
+    <header class="navbar">
+      <div class="logo">Innovative Circle</div>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="course.html">Courses</a></li>
+          <li><a href="certPage.html">Certificates</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Empowering the Next Generation of Creators and Developers</h1>
+        <button class="cta-button">Join the Community</button>
+      </div>
+      <div class="hero-image">
+        <img src="images/slazzer-preview-k8tcx.png" alt="Hero Illustration">
+      </div>
+    </section>
+
+    <section class="courses-section">
+      <div class="courses-wrapper">
+        <div class="courses-scroll-container">
+
+          <div class="course-card">
+            <i class="fa-solid fa-chart-bar card-icon"></i>
+            <h3>Data Analysis</h3>
+            <p>Master insights and visualization.</p>
+            <span class="price">N15,000</span>
+            <button class="view-btn" onclick="location.href='coursePage.html?course=data-science-pro'">View Courses</button>
+          </div>
+
+          <div class="course-card">
+            <i class="fa-solid fa-code card-icon"></i>
+            <h3>Web Development</h3>
+            <p>Build full-stack applications.</p>
+            <span class="price">N18,000</span>
+            <button class="view-btn" onclick="location.href='coursePage.html?course=fullstack-react'">View Courses</button>
+          </div>
+
+          <div class="course-card">
+            <i class="fa-solid fa-laptop card-icon"></i>
+            <h3>Frontend Dev</h3>
+            <p>Create stunning user interfaces.</p>
+            <span class="price">N18,000</span>
+            <button class="view-btn" onclick="location.href='coursePage.html?course=frontend-dev'">View Courses</button>
+          </div>
+
+          <div class="course-card">
+            <i class="fa-solid fa-pen-ruler card-icon"></i>
+            <h3>UI/UX Design</h3>
+            <p>Craft user-centric products.</p>
+            <span class="price">N12,000</span>
+            <button class="view-btn" onclick="location.href='coursePage.html?course=uiux-masterclass'">View Courses</button>
+          </div>
+
+          <div class="course-card">
+            <i class="fa-solid fa-cloud card-icon"></i>
+            <h3>Cloud Computing</h3>
+            <p>Scale your infrastructure.</p>
+            <span class="price">N25,000</span>
+            <button class="view-btn" onclick="location.href='coursePage.html?course=cloud-infrastructure'">View Courses</button>
+          </div>
+
+          <div class="course-card">
+            <i class="fa-solid fa-shield-halved card-icon"></i>
+            <h3>Cyber Security</h3>
+            <p>Protect digital assets.</p>
+            <span class="price">N20,000</span>
+            <button class="view-btn" onclick="location.href='coursePage.html?course=cyber-security-essentials'">View Courses</button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section">
+      <div class="about-bg"></div>
+
+      <h2 class="about-title">About Us</h2>
+
+      <div class="about-mission">
+        <p>We believe tech is the future, but too many young talents can't afford access to proper learning. Our mission is to make quality tech education accessible to everyone, regardless of background or resources, by connecting learners to real-world instructors and industry-standard skills.</p>
+      </div>
+
+      <div class="team-cards">
+        <div class="team-card">
+          <div class="team-photo">
+            <img src="images/Gemini_Generated_Image_1meedy1meedy1mee.png" alt="SciencePrince">
+          </div>
+          <h3>SciencePrince</h3>
+          <div class="team-socials">
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#"><i class="fa-solid fa-globe"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+
+        <div class="team-card">
+          <div class="team-photo">
+            <img src="images/Gemini_Generated_Image_5cekqg5cekqg5cek.png" alt="ThankGod">
+          </div>
+          <h3>ThankGod</h3>
+          <div class="team-socials">
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#"><i class="fa-solid fa-globe"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  <div class="page">
+
+    <div class="header">
+      <h1>My Projects</h1>
+      <p>A collection of things I've built across data, web, and design.</p>
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="data">Data Analysis</button>
+      <button class="filter-btn" data-filter="webdev">Web Dev</button>
+      <button class="filter-btn" data-filter="design">Design</button>
+    </div>
+
+    <div class="grid" id="grid">
+
+      <div class="card" data-cat="data">
+        <div class="card-thumb" style="background: linear-gradient(135deg, #0f2940, #1a4a7a);">
+          <i class="ti ti-chart-bar" style="color: #5ba4e6;"></i>
+        </div>
+        <div class="card-body">
+          <div class="card-title">Sales Dashboard</div>
+          <div class="card-desc">Interactive dashboard visualising monthly revenue, customer churn, and funnel metrics across 12 regions.</div>
+          <div class="card-tags"><span class="tag tag-data">Data Analysis</span></div>
+          <button class="view-btn">View project</button>
+        </div>
+      </div>
+
+      <div class="card" data-cat="webdev">
+        <div class="card-thumb" style="background: linear-gradient(135deg, #0f2d1e, #174a30);">
+          <i class="ti ti-brand-react" style="color: #4ec994;"></i>
+        </div>
+        <div class="card-body">
+          <div class="card-title">E-commerce Store</div>
+          <div class="card-desc">Full-stack store with Next.js and Stripe. Includes cart, auth, and an admin panel for product management.</div>
+          <div class="card-tags"><span class="tag tag-webdev">Web Dev</span></div>
+          <button class="view-btn">View project</button>
+        </div>
+      </div>
+
+      <div class="card" data-cat="design">
+        <div class="card-thumb" style="background: linear-gradient(135deg, #2d1030, #4a1a52);">
+          <i class="ti ti-brush" style="color: #d88be8;"></i>
+        </div>
+        <div class="card-body">
+          <div class="card-title">Brand Identity Kit</div>
+          <div class="card-desc">Logo system, color palette, typography scale, and 50+ Figma components for a fintech startup.</div>
+          <div class="card-tags"><span class="tag tag-design">Design</span></div>
+          <button class="view-btn">View project</button>
+        </div>
+      </div>
+
+      <div class="card" data-cat="data">
+        <div class="card-thumb" style="background: linear-gradient(135deg, #1a1a0f, #3a3a10);">
+          <i class="ti ti-trending-up" style="color: #d4a04a;"></i>
+        </div>
+        <div class="card-body">
+          <div class="card-title">Market Sentiment Tracker</div>
+          <div class="card-desc">NLP pipeline that scrapes headlines and assigns sentiment scores, plotted against live stock prices.</div>
+          <div class="card-tags"><span class="tag tag-data">Data Analysis</span></div>
+          <button class="view-btn">View project</button>
+        </div>
+      </div>
+
+      <div class="card" data-cat="webdev">
+        <div class="card-thumb" style="background: linear-gradient(135deg, #0d1f2d, #133047);">
+          <i class="ti ti-api" style="color: #5ba4e6;"></i>
+        </div>
+        <div class="card-body">
+          <div class="card-title">REST API Boilerplate</div>
+          <div class="card-desc">Express.js starter with JWT auth, rate limiting, Swagger docs, and PostgreSQL via Prisma ORM.</div>
+          <div class="card-tags"><span class="tag tag-webdev">Web Dev</span></div>
+          <button class="view-btn">View project</button>
+        </div>
+      </div>
+
+      <div class="card" data-cat="webdev">
+        <div class="card-thumb" style="background: linear-gradient(135deg, #13293d, #1e4d70);">
+          <i class="ti ti-device-desktop-code" style="color: #6bb8ff;"></i>
+        </div>
+        <div class="card-body">
+          <div class="card-title">Portfolio Website</div>
+          <div class="card-desc">Responsive personal portfolio showcasing projects, skills, and contact information.</div>
+          <div class="card-tags"><span class="tag tag-webdev">Web Dev</span></div>
+          <button class="view-btn">View Project</button>
+        </div>
+      </div>
+
+      <div class="card" data-cat="data">
+        <div class="card-thumb" style="background: linear-gradient(135deg, #243b0f, #3e6617);">
+          <i class="ti ti-database" style="color: #9ee45a;"></i>
+        </div>
+        <div class="card-body">
+          <div class="card-title">Customer Analytics</div>
+          <div class="card-desc">Dashboard analyzing customer retention, lifetime value, and purchasing behavior.</div>
+          <div class="card-tags"><span class="tag tag-data">Data Analysis</span></div>
+          <button class="view-btn">View Project</button>
+        </div>
+      </div>
+
+      <div class="card" data-cat="design">
+        <div class="card-thumb" style="background: linear-gradient(135deg, #32164d, #5b2390);">
+          <i class="ti ti-palette" style="color: #d88be8;"></i>
+        </div>
+        <div class="card-body">
+          <div class="card-title">Mobile Banking UI</div>
+          <div class="card-desc">Modern fintech mobile app designed in Figma with accessibility and usability in mind.</div>
+          <div class="card-tags"><span class="tag tag-design">Design</span></div>
+          <button class="view-btn">View Project</button>
+        </div>
+      </div>
+
+      <div class="card" data-cat="design">
+        <div class="card-thumb" style="background: linear-gradient(135deg, #1e0f30, #321a52);">
+          <i class="ti ti-layout-dashboard" style="color: #d88be8;"></i>
+        </div>
+        <div class="card-body">
+          <div class="card-title">SaaS UI Component Library</div>
+          <div class="card-desc">50+ accessible components — tables, modals, forms — with dark/light mode and full design token support.</div>
+          <div class="card-tags"><span class="tag tag-design">Design</span></div>
+          <button class="view-btn">View project</button>
+        </div>
+      </div>
+
+      <div class="empty" id="empty">No projects match this filter.</div>
+       
+    </div>
+    <div class="see"><button class="see-all">See all</button></div>
+  </div>
+
+    <footer class="site-footer">
+    <div class="footer-col">
+        <h3>Contact Us</h3>
+        <p>companyaccount53t@gmail.com</p>
+        <p>+234 7064820919</p>
+    </div>
+
+    <div class="footer-col">
+        <h3>Connect</h3>
+        <div class="footer-socials">
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#"><i class="fa-solid fa-globe"></i></a>
+        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+    </div>
+
+    <div class="footer-col">
+        <h3>Stay Updated</h3>
+        <p>Get exclusive insight and updates right to your inbox</p>
+        <div class="subscribe-box">
+        <input type="email" placeholder="Email Address">
+        <button class="subscribe-btn">Subscribe</button>
+        </div>
+    </div>
+    </footer>
+  </div>
+
+  <script src="js/script.js"></script>
+
+  <script>
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.card[data-cat]');
+    const empty = document.getElementById('empty');
+    const seeAllBtn = document.querySelector('.see-all');
+
+    let currentFilter = 'all';
+    let showAll = false;
+
+    function getLimit() {
+      return window.innerWidth <= 768 ? 3 : 6;
+    }
+
+    function updateProjects() {
+      const limit = getLimit();
+      let visibleCards = [];
+
+      projectCards.forEach(card => {
+        const match = currentFilter === 'all' || card.dataset.cat === currentFilter;
+        card.classList.add('hidden');
+        if (match) visibleCards.push(card);
+      });
+
+      visibleCards.forEach((card, index) => {
+        if (showAll || index < limit) card.classList.remove('hidden');
+      });
+
+      empty.classList.toggle('show', visibleCards.length === 0);
+      seeAllBtn.textContent = showAll ? 'Show Less' : 'See All';
+    }
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentFilter = btn.dataset.filter;
+        showAll = false;
+        updateProjects();
+      });
+    });
+
+    seeAllBtn.addEventListener('click', () => {
+      showAll = !showAll;
+      updateProjects();
+    });
+
+    window.addEventListener('resize', updateProjects);
+    updateProjects();
+  </script>
+
+</body>
+</html>

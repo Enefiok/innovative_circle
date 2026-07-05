@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courses — Innovative Circle</title>
+  <link rel="stylesheet" href="css/courses.css">
+</head>
+<body>
+
+  <div class="main-wrapper">
+    <div class="bg-texture"></div>
+
+    <header class="navbar">
+      <div class="logo">Innovative Circle</div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="certPage.html">Certificates</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="courses-content">
+      <h2>Find the Right Course for You</h2>
+
+      <div class="search-wrapper">
+        <div class="search-container">
+          <input
+            type="text"
+            id="search-input"
+            placeholder="Search courses..."
+            autocomplete="off"
+            aria-label="Search courses"
+            aria-autocomplete="list"
+            aria-controls="suggestions-list"
+          >
+          <button class="clear-btn" id="clear-btn" aria-label="Clear search" style="display:none;">
+            &#x2715;
+          </button>
+          <button class="filter-btn" id="filter-btn">Filter</button>
+        </div>
+
+        <!-- Suggestions dropdown -->
+        <ul class="suggestions-list" id="suggestions-list" role="listbox" aria-label="Course suggestions"></ul>
+
+        <!-- Filter chips -->
+        <div class="filter-chips" id="filter-chips" style="display:none;">
+          <button class="chip active" data-cat="all">All</button>
+          <button class="chip" data-cat="data">Data</button>
+          <button class="chip" data-cat="webdev">Web Dev</button>
+          <button class="chip" data-cat="design">Design</button>
+          <button class="chip" data-cat="devops">DevOps</button>
+          <button class="chip" data-cat="security">Security</button>
+          <button class="chip" data-cat="mobile">Mobile</button>
+          <button class="chip" data-cat="ai">AI / ML</button>
+          <button class="chip" data-cat="marketing">Marketing</button>
+          <button class="chip" data-cat="web3">Web3</button>
+        </div>
+      </div>
+
+      <div class="course-grid" id="course-grid">
+
+        <div class="card" data-cat="data" data-title="Data Science Pro" data-tags="python sql pandas data analysis statistics">
+          <div class="card-thumb" style="background: linear-gradient(135deg, #0f2940, #1a4a7a);">
+            <i class="ti ti-chart-bar" style="color: #5ba4e6;"></i>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Data Science Pro</div>
+            <p>Master Python, SQL, and Pandas.</p>
+            <div class="card-price">N15,000</div>
+            <button class="view-btn" onclick="location.href='coursePage.html?course=data-science-pro'">View Course</button>
+          </div>
+        </div>
+
+        <div class="card" data-cat="webdev" data-title="Fullstack React" data-tags="react javascript frontend backend fullstack web developer node html css">
+          <div class="card-thumb" style="background: linear-gradient(135deg, #0f2d1e, #174a30);">
+            <i class="ti ti-brand-react" style="color: #4ec994;"></i>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Fullstack React</div>
+            <p>Build modern web applications.</p>
+            <div class="card-price">N18,000</div>
+            <button class="view-btn" onclick="location.href='coursePage.html?course=fullstack-react'">View Course</button>
+          </div>
+        </div>
+
+        <div class="card" data-cat="design" data-title="UI/UX Masterclass" data-tags="figma design prototype wireframe ux ui user experience interface">
+          <div class="card-thumb" style="background: linear-gradient(135deg, #2d1030, #4a1a52);">
+            <i class="ti ti-brush" style="color: #d88be8;"></i>
+          </div>
+          <div class="card-body">
+            <div class="card-title">UI/UX Masterclass</div>
+            <p>Advanced Figma and Prototyping.</p>
+            <div class="card-price">N12,000</div>
+            <button class="view-btn" onclick="location.href='coursePage.html?course=uiux-masterclass'">View Course</button>
+          </div>
+        </div>
+
+        <div class="card" data-cat="devops" data-title="Cloud Infrastructure" data-tags="aws docker kubernetes cloud devops infrastructure deployment server linux">
+          <div class="card-thumb" style="background: linear-gradient(135deg, #1e0f30, #321a52);">
+            <i class="ti ti-cloud" style="color: #88a8ff;"></i>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Cloud Infrastructure</div>
+            <p>AWS, Docker, and Kubernetes.</p>
+            <div class="card-price">N25,000</div>
+            <button class="view-btn" onclick="location.href='coursePage.html?course=cloud-infrastructure'">View Course</button>
+          </div>
+        </div>
+
+        <div class="card" data-cat="security" data-title="Cyber Security Essentials" data-tags="cybersecurity hacking network defense penetration testing firewall encryption">
+          <div class="card-thumb" style="background: linear-gradient(135deg, #3d0d0d, #521a1a);">
+            <i class="ti ti-shield-lock" style="color: #ff8b8b;"></i>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Cyber Security Essentials</div>
+            <p>Network defense and ethical hacking.</p>
+            <div class="card-price">N20,000</div>
+            <button class="view-btn" onclick="location.href='coursePage.html?course=cyber-security-essentials'">View Course</button>
+          </div>
+        </div>
+
+        <div class="card" data-cat="mobile" data-title="Mobile App Dev" data-tags="react native mobile ios android app developer smartphone flutter">
+          <div class="card-thumb" style="background: linear-gradient(135deg, #1a1a0f, #3a3a10);">
+            <i class="ti ti-device-mobile" style="color: #e4d45a;"></i>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Mobile App Dev</div>
+            <p>React Native for iOS and Android.</p>
+            <div class="card-price">N18,000</div>
+            <button class="view-btn" onclick="location.href='coursePage.html?course=mobile-app-dev'">View Course</button>
+          </div>
+        </div>
+
+        <div class="card" data-cat="webdev" data-title="Frontend Development" data-tags="html css javascript frontend react ui responsive web developer">
+          <div class="card-thumb" style="background: linear-gradient(135deg, #0f2035, #1a3a5c);">
+            <i class="ti ti-code" style="color: #5ba4e6;"></i>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Frontend Development</div>
+            <p>HTML, CSS, JavaScript and React.</p>
+            <div class="card-price">N18,000</div>
+            <button class="view-btn" onclick="location.href='coursePage.html?course=frontend-dev'">View Course</button>
+          </div>
+        </div>
+
+        <div class="card" data-cat="ai" data-title="AI & Machine Learning" data-tags="tensorflow neural network machine learning deep learning artificial intelligence model training">
+          <div class="card-thumb" style="background: linear-gradient(135deg, #0d2d2a, #134743);">
+            <i class="ti ti-robot" style="color: #5be6d8;"></i>
+          </div>
+          <div class="card-body">
+            <div class="card-title">AI & Machine Learning</div>
+            <p>TensorFlow and Neural Networks.</p>
+            <div class="card-price">N30,000</div>
+            <button class="view-btn" onclick="location.href='coursePage.html?course=ai-machine-learning'">View Course</button>
+          </div>
+        </div>
+
+        <div class="card" data-cat="marketing" data-title="Digital Marketing" data-tags="seo sem content strategy social media ads google facebook marketing digital">
+          <div class="card-thumb" style="background: linear-gradient(135deg, #2d260d, #473e13);">
+            <i class="ti ti-speakerphone" style="color: #e6b85b;"></i>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Digital Marketing</div>
+            <p>SEO, SEM, and Content Strategy.</p>
+            <div class="card-price">N10,000</div>
+            <button class="view-btn" onclick="location.href='coursePage.html?course=digital-marketing'">View Course</button>
+          </div>
+        </div>
+
+        <div class="card" data-cat="web3" data-title="Web3 & Blockchain" data-tags="blockchain solidity smart contract ethereum crypto nft defi web3 decentralized">
+          <div class="card-thumb" style="background: linear-gradient(135deg, #1d0d2d, #301347);">
+            <i class="ti ti-currency-ethereum" style="color: #b88bff;"></i>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Web3 & Blockchain</div>
+            <p>Smart contracts with Solidity.</p>
+            <div class="card-price">N28,000</div>
+            <button class="view-btn" onclick="location.href='coursePage.html?course=web3-blockchain'">View Course</button>
+          </div>
+        </div>
+
+        <div class="card" data-cat="design" data-title="Advanced Branding" data-tags="branding visual identity typography logo graphic design brand">
+          <div class="card-thumb" style="background: linear-gradient(135deg, #0d1f2d, #133047);">
+            <i class="ti ti-photo" style="color: #5ba4e6;"></i>
+          </div>
+          <div class="card-body">
+            <div class="card-title">Advanced Branding</div>
+            <p>Visual identity and typography.</p>
+            <div class="card-price">N14,000</div>
+            <button class="view-btn" onclick="location.href='coursePage.html?course=advanced-branding'">View Course</button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- No results message -->
+      <div class="no-results" id="no-results" style="display:none;">
+        <i class="ti ti-search-off"></i>
+        <p>No courses found for "<span id="no-results-term"></span>"</p>
+        <small>Try different keywords or check your spelling</small>
+      </div>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-col">
+        <h3>Contact Us</h3>
+        <p>companyaccount53t@gmail.com</p>
+        <p>+234 7064820919</p>
+      </div>
+      <div class="footer-col">
+        <h3>Connect</h3>
+        <div class="footer-socials">
+          <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="#"><i class="fa-solid fa-globe"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h3>Stay Updated</h3>
+        <p>Get exclusive insight and updates right to your inbox</p>
+        <div class="subscribe-box">
+          <input type="email" placeholder="Email Address">
+          <button class="subscribe-btn">Subscribe</button>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="js/search.js"></script>
+</body>
+</html>

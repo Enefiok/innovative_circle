@@ -1,0 +1,390 @@
+/* --- GLOBAL STYLES --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    overflow-y: scroll;
+}
+
+body {
+    background-color: #050505;
+    color: #e0e0e0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 10px;
+    overflow-x: hidden;
+}
+
+.main-wrapper {
+    position: relative;
+    border: 2px solid #00d4ff;
+    border-radius: 20px;
+    padding: 20px;
+    background: radial-gradient(circle at top right, rgba(17, 26, 46, 0.7), rgba(5, 5, 5, 0.9));
+    overflow: visible;
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.2);
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- TEXTURE LAYER --- */
+.bg-texture {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('../images/Gemini_Generated_Image_20vvvt20vvvt20vv.png');
+    background-size: cover;
+    background-position: center;
+    z-index: 0;
+    opacity: 0.1;
+    pointer-events: none;
+}
+
+/* --- NAVIGATION --- */
+.navbar {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    align-items: center;
+    animation: fadeIn 1s ease-out 0.3s backwards;
+}
+
+.logo { font-weight: 600; font-size: 1.2rem; color: #fff; }
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #b0b0b0;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 400;
+    transition: 0.3s;
+}
+
+.nav-links a:hover { color: #00d4ff; }
+
+/* --- COURSE CONTENT AREA --- */
+.courses-content {
+    padding: 40px;
+    z-index: 1;
+    position: relative;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.courses-content h2 {
+    margin-bottom: 30px;
+    font-size: 1.7rem;
+    color: #fff;
+    font-weight: lighter;
+}
+
+/* --- SEARCH WRAPPER --- */
+.search-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* --- SEARCH BAR --- */
+.search-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.search-container input {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px 20px;
+    background: #111;
+    border: 1px solid #333;
+    border-radius: 8px;
+    color: white;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.search-container input:focus {
+    border-color: #00d4ff;
+}
+
+/* --- FILTER BUTTON --- */
+.filter-btn {
+    padding: 10px 25px;
+    background: rgba(0, 212, 255, 0.15);
+    color: #00d4ff;
+    border: 1px solid #00d4ff;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.filter-btn:hover {
+    background: #00d4ff;
+    color: #050505;
+}
+
+/* --- CLEAR BUTTON --- */
+.clear-btn {
+    background: #222;
+    border: 1px solid #444;
+    color: #fff;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    transition: 0.2s;
+    flex-shrink: 0;
+}
+
+.clear-btn:hover {
+    background: #444;
+    color: #00d4ff;
+}
+
+/* --- SUGGESTIONS DROPDOWN --- */
+.suggestions-list {
+    position: absolute;
+    top: calc(100% + 5px);
+    left: 0;
+    width: calc(100% - 90px); /* aligns under the input, not the filter button */
+    background: #111;
+    border: 1px solid #333;
+    border-radius: 8px;
+    z-index: 100;
+    list-style: none;
+    display: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.suggestions-list.visible {
+    display: block;
+}
+
+.suggestions-list li {
+    padding: 12px 20px;
+    color: #fff;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+}
+
+.suggestions-list li:hover,
+.suggestions-list li.highlighted {
+    background: #1a1a1a;
+    color: #00d4ff;
+}
+
+.suggestion-cat {
+    color: #888;
+    font-size: 0.8rem;
+}
+
+/* --- FILTER CHIPS --- */
+.filter-chips {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.chip {
+    padding: 8px 16px;
+    background: #111;
+    border: 1px solid #333;
+    color: #888;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 0.9rem;
+}
+
+.chip:hover {
+    border-color: #00d4ff;
+    color: #fff;
+}
+
+.chip.active {
+    background: #00d4ff;
+    color: #050505;
+    border-color: #00d4ff;
+    font-weight: 600;
+}
+
+/* --- COURSE GRID --- */
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+/* --- HIDDEN CARD (CRITICAL FIX) --- */
+.card.hidden {
+    display: none !important;
+}
+
+/* --- CARD STYLES --- */
+.card {
+    background: #0c0c0c;
+    border: 1px solid #1a1a1a;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s, border-color 0.3s;
+    text-align: left;
+}
+
+.card:hover {
+    border-color: #00d4ff;
+    transform: translateY(-5px);
+}
+
+.card-thumb {
+    height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.card-body p {
+    font-size: 0.9rem;
+    color: #888;
+    margin-bottom: 15px;
+}
+
+.card-price {
+    font-weight: bold;
+    color: #00d4ff;
+    margin-bottom: 15px;
+}
+
+.view-btn {
+    width: 100%;
+    padding: 10px;
+    background: transparent;
+    border: 1px solid #00d4ff;
+    color: #00d4ff;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.view-btn:hover {
+    background: #00d4ff;
+    color: #050505;
+}
+
+/* --- NO RESULTS --- */
+.no-results {
+    text-align: center;
+    padding: 60px 20px;
+    color: #555;
+}
+
+.no-results i {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.no-results p {
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+    color: #888;
+}
+
+.no-results small {
+    font-size: 0.85rem;
+    color: #555;
+}
+
+/* --- FOOTER --- */
+.site-footer {
+    margin-top: 60px;
+    padding: 40px;
+    border-top: 1px solid #1a2a3a;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    color: #a0a0a0;
+}
+
+.footer-col h3 {
+    color: #ffffff;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+.footer-col p {
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 15px;
+    font-size: 1.2rem;
+}
+
+.footer-socials a { color: #00d4ff; }
+
+.subscribe-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 300px;
+}
+
+.subscribe-box input {
+    background: #111;
+    border: 1px solid #333;
+    padding: 10px;
+    border-radius: 5px;
+    color: white;
+}
+
+.subscribe-btn {
+    background: #00d4ff;
+    color: #050505;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+}

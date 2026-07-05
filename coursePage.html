@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Course — Innovative Circle</title>
+  <link rel="stylesheet" href="css/courses.css">
+  <link rel="stylesheet" href="css/coursePage.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <div class="main-wrapper">
+    <div class="bg-texture"></div>
+
+    
+
+    <main class="cp-main">
+
+      <!-- Top bar: back link + live badge -->
+      <div class="cp-topbar">
+        <a href="#" class="cp-back">
+          <i class="fa-solid fa-arrow-left"></i> Back to Courses
+        </a>
+        <span class="cp-live-badge" id="cp-live-badge" style="display:none;">
+          <span class="cp-live-dot"></span> LIVE
+        </span>
+      </div>
+
+      <!-- Course title block -->
+      <div class="cp-hero">
+        <h1 id="cp-title">—</h1>
+        <p id="cp-subtitle" class="cp-subtitle">—</p>
+      </div>
+
+      <!-- Two-column content -->
+      <div class="cp-grid">
+
+        <!-- LEFT COLUMN -->
+        <div class="cp-left">
+
+          <div class="cp-card">
+            <h3 class="cp-card-heading">What You'll Learn</h3>
+            <ul class="cp-learn-list" id="cp-learn-list">
+              <!-- filled by JS -->
+            </ul>
+          </div>
+
+          <div class="cp-card">
+            <h3 class="cp-card-heading">Duration</h3>
+            <p id="cp-duration" class="cp-meta-value">—</p>
+          </div>
+
+          <div class="cp-card">
+            <h3 class="cp-card-heading">Investment</h3>
+            <p id="cp-price" class="cp-meta-value cp-price">—</p>
+            <p id="cp-payment-note" class="cp-payment-note">—</p>
+          </div>
+
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="cp-right">
+
+          <div class="cp-card">
+            <h3 class="cp-card-heading">How to Join</h3>
+            <div class="cp-telegram-handle" id="cp-telegram-handle">
+              <i class="fa-brands fa-telegram"></i>
+              <span id="cp-telegram-username">—</span>
+            </div>
+            <ol class="cp-join-steps" id="cp-join-steps">
+              <!-- filled by JS -->
+            </ol>
+
+            <!-- Warning box (only shown if course has a warning) -->
+            <div class="cp-warning" id="cp-warning" style="display:none;">
+              <i class="fa-solid fa-triangle-exclamation"></i>
+              <p id="cp-warning-text">—</p>
+            </div>
+          </div>
+
+          <div class="cp-card">
+            <h3 class="cp-card-heading">Got Questions?</h3>
+            <p class="cp-questions-text">Feel free to send a DM, we are always active</p>
+            <div class="cp-contact-icons">
+              <a id="cp-whatsapp-link" href="#" class="cp-contact-icon cp-wa" title="WhatsApp">
+                <i class="fa-brands fa-whatsapp"></i>
+              </a>
+              <a id="cp-telegram-link" href="#" class="cp-contact-icon cp-tg" title="Telegram">
+                <i class="fa-brands fa-telegram"></i>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </main>
+
+  </div>
+
+  <script src="js/coursePage.js"></script>
+</body>
+</html>
